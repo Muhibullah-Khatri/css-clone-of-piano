@@ -1,0 +1,44 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: lavender;
+  margin: 40px;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: dodgerblue;
+  letter-spacing: 1px;
+}
+
+table {
+  width: 80%;                 
+  margin: auto;              
+  border-collapse: collapse;  
+  background-color: white;
+  border-radius: 8px;
+}
+
+
+th {
+  background-color: lightblue;
+  text-align: left;
+  padding: 12px 15px;
+  font-size: 16px;
+  border-bottom: 2px solid gray;
+}
+
+
+td {
+  padding: 10px 15px;
+  border-bottom: 1px solid gray;
+  line-height: 1.4;
+}
+
+
+td img {
+  width: 100px;
+  height: 70px;
+}
+
